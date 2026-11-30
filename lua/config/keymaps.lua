@@ -33,13 +33,16 @@ end
 -- #########################################
 vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<CR>", { silent = true })
 
--- ################################################
--- # Change focus of split using <Ctrl + h/j/k/l> #
--- ################################################
+-- ##########################################################
+-- # Split related keymaps: change focus, create and delete #
+-- ##########################################################
 vim.keymap.set("n", "<C-h>", "<C-w>h", { desc = "Move to left split" })
 vim.keymap.set("n", "<C-j>", "<C-w>j", { desc = "Move to lower split" })
 vim.keymap.set("n", "<C-k>", "<C-w>k", { desc = "Move to upper split" })
 vim.keymap.set("n", "<C-l>", "<C-w>l", { desc = "Move to right split" })
+vim.keymap.set("n", "<leader>wh", "<cmd>split<CR>")
+vim.keymap.set("n", "<leader>wv", "<cmd>vsplit<CR>")
+vim.keymap.set("n", "<leader>wd", "<cmd>close<CR>")
 
 -- ###################################
 -- # Replace in the selection keymap #
