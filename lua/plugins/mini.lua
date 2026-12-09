@@ -93,12 +93,12 @@ return {
 			-- ### mini.surround ###
 			require("mini.surround").setup({
 				mappings = {
-					add = "sa",
-					delete = "sd",
-					find = "sf",
-					find_left = "sF",
-					highlight = "sh",
-					replace = "sr",
+					add = "<leader>sa",
+					delete = "<leader>sd",
+					find = "<leader>sf",
+					find_left = "<leader>sF",
+					highlight = "<leader>sh",
+					replace = "<leader>sr",
 					suffix_last = "l",
 					suffix_next = "n",
 				},
