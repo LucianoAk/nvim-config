@@ -146,6 +146,9 @@ return {
 
 			-- ### mini.animate ###
 			require("mini.animate").setup({
+				cursor = {
+					enable = false,
+				},
 				resize = {
 					enable = false,
 				},
