@@ -3,7 +3,7 @@ return {
 		"mfussenegger/nvim-jdtls",
 		dependencies = {
 			"neovim/nvim-lspconfig",
-			"mason.org/mason.nvim",
+			"mason-org/mason.nvim",
 		},
 		ft = { "java" },
 		config = function()
