@@ -1,5 +1,4 @@
 require("config.options")
 require("config.autocmds")
-require("config.bufferline")
 require("config.lazy")
 require("config.keymaps")

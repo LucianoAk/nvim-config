@@ -24,9 +24,6 @@ vim.api.nvim_set_hl(0, "NormalNC", { bg = "NONE" })
 vim.api.nvim_set_hl(0, "SignColumn", { bg = "NONE" })
 vim.api.nvim_set_hl(0, "EndOfBuffer", { bg = "NONE" })
 
--- Bufferline configuration
-vim.opt.tabline = "%!v:lua.Bufferline.get_bufferline()"
-
 -- Hide eob(End Of Buffer) characters
 vim.opt.fillchars = {
 	eob = " ",

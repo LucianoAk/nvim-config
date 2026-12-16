@@ -159,6 +159,8 @@ return {
 					enable = false,
 				},
 			})
+
+			require("mini.tabline").setup()
 		end,
 	},
 }

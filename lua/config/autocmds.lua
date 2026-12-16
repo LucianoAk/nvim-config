@@ -5,13 +5,6 @@ vim.api.nvim_create_autocmd("TermOpen", {
 	end,
 })
 
--- Update the tabline visibility whenever the buffer list changes
-vim.api.nvim_create_autocmd({ "BufAdd", "BufDelete", "BufEnter" }, {
-	callback = function()
-		vim.opt.showtabline = Bufferline.get_bufferline_visibility()
-	end,
-})
-
 -- Set buffer-local keymaps when an LSP client attaches to a buffer
 vim.api.nvim_create_autocmd("LspAttach", {
 	callback = function(args)
