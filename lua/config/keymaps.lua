@@ -1,6 +1,8 @@
--- ###################
--- # Toggle Terminal #
--- ###################
+-- ###############################
+-- # Terminal Keymaps            #
+-- # - Toggle Main Terminal      #
+-- # - Exit insert terminal mode #
+-- ###############################
 local term_buf = nil
 local term_win = nil
 
@@ -27,6 +29,11 @@ end
 for _, key in ipairs({ "<C-\\>", "<C-/>" }) do
 	vim.keymap.set({ "n", "t" }, key, toggle_terminal, { desc = "Toggle Main Terminal" })
 end
+
+vim.keymap.set("t", "<M-Esc>", "<C-\\><C-n>", {
+	desc = "Exit insert terminal mode",
+	silent = true,
+})
 
 -- #########################################
 -- # Turn off Search Highlight using <Esc> #
