@@ -5,9 +5,11 @@
 -- ###############################
 local term_buf = nil
 local term_win = nil
+local mode = nil
 
 local function toggle_terminal()
 	if term_win and vim.api.nvim_win_is_valid(term_win) then
+		mode = vim.api.nvim_get_mode().mode
 		vim.api.nvim_win_hide(term_win)
 		term_win = nil
 		return
@@ -23,7 +25,11 @@ local function toggle_terminal()
 		term_buf = vim.api.nvim_get_current_buf()
 	end
 
-	vim.cmd("startinsert")
+	if mode == "t" then
+		vim.cmd("startinsert")
+	else
+		vim.cmd("stopinsert")
+	end
 end
 
 for _, key in ipairs({ "<C-\\>", "<C-/>" }) do
